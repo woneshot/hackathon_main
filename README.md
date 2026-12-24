@@ -1,22 +1,27 @@
-# Hackathon Project: Award-Winning Style & Sound
+# Hackathon Project — Award-Winning Style & Sound
 
-This repository contains the source code for a game developed during a **48-hour Game Development Hackathon**. Our team was honored to win the **"Best Art & Sound Style"** award for this project.
+**EN.** A playable game created from scratch during a 48-hour game-development hackathon with Godot. The project received the **Best Art & Sound Style** award.
 
-## 🏆 Achievements:
-- **Award:** Best Visual & Audio Aesthetic.
-- **Role:** Team Lead & Sound Designer / Developer.
-- **Challenge:** Developed a playable build from scratch within a strict 48-hour deadline.
+**RU.** Игровой проект, созданный за 48 часов на геймдев-хакатоне. Команда получила награду **Best Art & Sound Style** за визуальный стиль и звуковое оформление.
 
-## 🕹 Project Highlights:
-- **Atmospheric Soundscape:** Custom-crafted audio designed to enhance the game's unique dark aesthetic.
-- **Visual Polish:** Integration of 2D/3D assets with specific post-processing to achieve a cohesive art style.
-- **Team Collaboration:** Successfully led a multi-disciplinary team, managing tasks and priorities in a high-pressure environment.
+## Результат
 
-## 🛠 Tech Stack:
-- **Engine:** Godot
-- **Audio:** Ableton Live (Sound Design & Production)
-- **Version Control:** Git
+- **Награда:** Best Art & Sound Style;
+- **Формат:** 48-часовой командный хакатон;
+- **Роль:** тимлид, sound designer и разработчик;
+- **Задача:** собрать играбельный проект с атмосферным звуком и цельным художественным стилем.
 
-## 🔗 Links:
-https://fungi.by/hackathon
-Https://www.instagram.com/p/DWl8EKgDE79/?img_index=4&igsh=cXNzN2w1bHdsYmJ2
+## Стек
+
+**Godot 4.6 · GDScript · Ableton Live · Git**
+
+## Запуск
+
+1. Установите **Godot 4.6**.
+2. Импортируйте [`project.godot`](project.godot).
+3. Нажмите `F5`.
+
+## Материалы
+
+- [Страница проекта на сайте хакатона](https://fungi.by/hackathon)
+- [Публикация о результате](https://www.instagram.com/p/DWl8EKgDE79/)
